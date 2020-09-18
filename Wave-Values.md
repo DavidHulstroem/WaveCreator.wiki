@@ -28,4 +28,4 @@
 | 22 | New Container | Opens up a new window where you can create your own containers, works best if the save location is in a mod in your streaming assets |
 | 23 | Load Wave Json | Here you can select an already made wave json from anywhere on your computer and load it into the program |
 | 24 | Refresh Assets | Just re-looks through all your mods in the streaming assets and adding anything new that it found, like a new container you just made |
-| 24 | Generate Json | When you are done with the wave press generate and it will create a json file at the save-location with your wave. Remember a wave can't just be in a folder by itself, you need a manifest json like any other mod!! |
+| 24 | Generate Json | When you are done with the wave, press generate, and it will create a json file at the save-location with your wave. Remember a wave can't just be in a folder by itself, you need a manifest json like any other mod!! |
