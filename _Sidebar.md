@@ -1,8 +1,11 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Overview
+> * [Home][home]
+> * [Installation][install]
+> ## Userguide
+> * [WaveValues][wavevalues]
+> * [ContainerValues][containervalues]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/DavidHulstroem/WaveCreator/wiki
+[install]: https://github.com/DavidHulstroem/WaveCreator/wiki/Installation
+[wavevalues]: https://github.com/DavidHulstroem/WaveCreator/wiki/Wave-Values
+[containervalues]: https://github.com/DavidHulstroem/WaveCreator/wiki/Container-Values
