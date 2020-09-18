@@ -1,5 +1,5 @@
 ### Info
-This program is not gonna make a mod for you, but it will make all the dirty json work that comes with waves! so remember to make a mod folder inside your streaming assets with a manifest file!
+This program is not gonna make a mod for you, but it will make all the dirty json work that comes with waves for you! so remember to make a mod folder inside your streaming assets with a manifest file!
 
 ***
 
