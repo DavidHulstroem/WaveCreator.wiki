@@ -1,2 +1,2 @@
-![GuideImg](https://i.imgur.com/cplaAwc.png)
+![GuideImg](https://i.imgur.com/k4LhCDp.png)
 
