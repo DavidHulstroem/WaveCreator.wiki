@@ -1,4 +1,4 @@
-# Wave Creator Wiki
+# Wave Wiki
 > * [Home][home]
 > * [Installation][install]
 > ## Userguide
