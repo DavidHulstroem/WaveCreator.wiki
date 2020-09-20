@@ -1,6 +1,6 @@
 # Wave Values
 
-![Guide Image](https://i.imgur.com/kWLkhn7.jpg)
+![Guide Image](https://i.imgur.com/YJF8ISk.png)
 
 |   |     | Description |
 |---|---|-------------|
@@ -14,7 +14,7 @@
 | 8 | Player Health Multiplier | Change the amount of health the player has when starting the wave            |
 | 9 | Enemy Health Multiplier | Change the amount of health the enemy has when starting the wave            |
 | 10 | Groups | Waves consists of groups which are basically just a type of enemy. A group can only consist of one type of enemy, but you can set how many of that type should spawn, and since loot tables are a thing, their loadout can be random for each enemy           |
-| 11 | CreatureTable | The base type of enemy in the group |
+| 11 | ReferenceID | You can choose between a table (A list of possible enemies) or just a single enemy type. This is the base creature, loadout and other features can be changed later on |
 | 12 | Container | This is the enemy's loadout, you can use one found in your streaming assets, or create one with the "New Container" button. To use another container than what comes with the Creature Table, you have to tick the checkbox! |
 | 13 | Brain | How the enemy behaves, currently you can only use the ones found in your streaming assets. Remember to tick the checkbox to override the default one! |
 | 14 | Faction | Who the enemy will attack (-1: passive) 0 is normally used. Remember to tick the checkbox to override the default faction! |
