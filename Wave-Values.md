@@ -1,6 +1,6 @@
 # Wave Values
 
-![Guide Image](hhttps://i.imgur.com/HZZjD1l.png)
+![Guide Image](https://i.imgur.com/HZZjD1l.png)
 
 |   |     | Description |
 |---|---|-------------|
